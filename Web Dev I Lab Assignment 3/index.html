@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+  <!-- Header & Flexbox Navigation -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="logo">My Portfolio</a>
+      <nav class="navbar" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Flexbox: Intro Left, Image Right) -->
+    <section class="hero fade-in-section">
+      <div class="hero-content">
+        <h1 class="hero-greeting">Hi, I am</h1>
+        <h2 class="hero-role">Full Stack Developer</h2>
+        <p class="hero-tagline">Building modern web applications with MERN stack.</p>
+      </div>
+
+      <div class="hero-media">
+        <img
+          src="/dildho.jpg"
+          alt="Profile avatar of John Doe"
+          class="hero-img"
+        />
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section fade-in-section">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        Hello! My name is John Doe, and I am currently learning web development. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages. I am a student at K.R. Mangalam University, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development. With a hardworking and consistent mindset, I am determined to grow as a developer and build creative projects that make a real impact.
+      </p>
+    </section>
+
+    <!-- Skills Section (CSS Grid Cards) -->
+    <section id="skills" class="section fade-in-section">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>HTML</h3>
+          <p>Beginner</p>
+        </article>
+        <article class="skill-card">
+          <h3>CSS</h3>
+          <p>Beginner</p>
+        </article>
+        <article class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Learning</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section (CSS Grid Cards) -->
+    <section id="projects" class="section fade-in-section">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Project 1</h3>
+          <p>A simple HTML &amp; CSS webpage.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project 2</h3>
+          <p>Another awesome mini project.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in-section">
+      <h2 class="section-title">Contact Me</h2>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+            minlength="2"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Write your message"
+            required
+            minlength="5"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 John Doe. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Back to Top</a>
+
+</body>
+</html>
